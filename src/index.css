@@ -1,0 +1,83 @@
+:root {
+    --fb-background: #101114;
+    --fb-surface: #17191d;
+    --fb-surface-raised: #24262b;
+    --fb-accent: #f4c430;
+    --fb-text: #f5f6f8;
+    --fb-text-muted: #a8abb3;
+    --fb-border: #303238;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    color-scheme: dark;
+}
+
+body {
+    margin: 0;
+    background-color: var(--fb-background);
+    color: var(--fb-text);
+}
+
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+a {
+    color: var(--fb-accent);
+    text-decoration: none;
+}
+
+    a:hover {
+        color: #ffe17a;
+    }
+
+    a:focus-visible {
+        outline: 2px solid var(--fb-accent);
+        outline-offset: 4px;
+    }
+
+.fb-header {
+    background: var(--fb-surface);
+    border-bottom: 3px solid var(--fb-accent);
+}
+
+.fb-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--fb-text);
+}
+
+.fb-brand-logo {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.fb-brand-name {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+}
+
+.fb-brand-tagline {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    color: var(--fb-text-muted);
+}
+
+.fb-footer {
+    background: var(--fb-surface);
+    border-top: 1px solid var(--fb-border);
+    color: var(--fb-text-muted);
+}

@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="FoulBananas/FoulBananas.csproj" />
+  <Project Path="foulbananas.esproj">
+    <Build />
+    <Deploy />
+  </Project>
 </Solution>
